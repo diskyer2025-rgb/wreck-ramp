@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#1a0f24" />
+  <title>Wreck Ramp</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-row">
+        <span id="distance">0 m</span>
+        <span id="best">BEST 0 m</span>
+      </div>
+      <div id="hint" class="hint">HOLD GAS</div>
+    </div>
+    <div id="wreck-overlay" class="overlay hidden" aria-hidden="true">
+      <div class="panel">
+        <h1>WRECKED</h1>
+        <p id="wreck-stats">0 m</p>
+        <div class="btn-row">
+          <button id="btn-retry" type="button">RETRY</button>
+          <button id="btn-continue" type="button" class="hidden">WATCH AD · CONTINUE</button>
+        </div>
+      </div>
+    </div>
+    <div id="ad-overlay" class="overlay hidden" aria-hidden="true">
+      <div class="panel ad-panel">
+        <p class="ad-kicker">Rewarded continue</p>
+        <h2>FAKE AD</h2>
+        <p id="ad-timer">1.5s</p>
+        <p class="ad-note">Stub only — CrazyGames RV plugs in here</p>
+      </div>
+    </div>
+  </div>
+  <script src="vendor/matter.min.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
